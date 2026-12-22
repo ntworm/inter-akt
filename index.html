@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="INTER:AKT opens Gaussian splatting captures in the browser, moves a camera through them and puts light, fog, lines, expansion and glitch on their points.">
+  <meta property="og:title" content="INTER:AKT">
+  <meta property="og:description" content="Opens Gaussian splatting captures in the browser, moves a camera through them and puts effects on their points.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ntworm.github.io/inter-akt/">
+  <meta property="og:image" content="https://ntworm.github.io/inter-akt/images/effects-en.webp">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0f1114">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="./app/fonts/JetBrainsMono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./app/fonts/Antonio-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <title>INTER:AKT</title>
+  <script type="module" crossorigin src="./assets/index-D02ibIKA.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CQzlXtID.css">
+</head>
+<body>
+  <header class="bar">
+    <a class="brand" href="#top">INTER:AKT</a>
+    <nav>
+      <a href="#uses"><span lang="en">Uses</span><span lang="pt">Usos</span></a>
+      <a href="#effects"><span lang="en">Effects</span><span lang="pt">Efeitos</span></a>
+      <a href="#interface">Interface</a>
+      <a href="#open"><span lang="en">Your capture</span><span lang="pt">Sua captura</span></a>
+      <a href="#midi">MIDI</a>
+    </nav>
+    <button class="lang" id="lang" type="button"><span lang="en">Português</span><span lang="pt">English</span></button>
+    <a class="go" href="./app/index.html" data-app><span lang="en">Open the app</span><span lang="pt">Abrir o app</span></a>
+  </header>
+
+  <main id="top">
+    <div class="stage">
+      <div class="col">
+        <section class="hero">
+          <h1>INTER:AKT</h1>
+          <p class="what">
+            <span lang="en">Opens Gaussian splatting captures in the browser, moves a camera through them and puts light, fog, lines, expansion and glitch on their points. It is played from the panel, from a tap on the image or from MIDI, and it saves the image as a PNG photo or a WebM video.</span>
+            <span lang="pt">Abre capturas em Gaussian splatting no navegador, move uma câmera por dentro delas e põe luz, névoa, linhas, expansão e glitch nos pontos delas. Dá para tocar pelo painel, por um toque na imagem ou por MIDI, e a imagem sai como foto PNG ou vídeo WebM.</span>
+          </p>
+          <div class="cta">
+            <a class="go big" href="./app/index.html" data-app><span lang="en">Open the app</span><span lang="pt">Abrir o app</span></a>
+            <a class="ghost" href="#open"><span lang="en">How to open your capture</span><span lang="pt">Como abrir a sua captura</span></a>
+          </div>
+          <table class="spec">
+            <tr><th><span lang="en">Opens</span><span lang="pt">Abre</span></th><td>.ply, .spz, .splat, .ksplat, .sog</td></tr>
+            <tr><th><span lang="en">Runs in</span><span lang="pt">Roda em</span></th><td><span lang="en">Edge and Chrome. The file stays on your machine.</span><span lang="pt">Edge e Chrome. O arquivo fica na sua máquina.</span></td></tr>
+            <tr><th><span lang="en">Use</span><span lang="pt">Uso</span></th><td><span lang="en">Free for noncommercial use, with no account and nothing to install. Commercial use needs the <a href="#license">permission of the author</a>.</span><span lang="pt">Livre para uso não comercial, sem conta e sem instalar nada. Uso comercial precisa da <a href="#license">autorização do autor</a>.</span></td></tr>
+            <tr><th><span lang="en">Control</span><span lang="pt">Controle</span></th><td><span lang="en">Panel, keyboard, tap on the image, MIDI</span><span lang="pt">Painel, teclado, toque na imagem, MIDI</span></td></tr>
+            <tr><th><span lang="en">Saves</span><span lang="pt">Salva</span></th><td><span lang="en">PNG photo, WebM video, the Set of the scene</span><span lang="pt">Foto PNG, vídeo WebM, o Set da cena</span></td></tr>
+            <tr><th><span lang="en">Drawn by</span><span lang="pt">Desenho</span></th><td><a href="https://sparkjs.dev" target="_blank" rel="noopener noreferrer">Spark</a><span lang="en"> and three.js</span><span lang="pt"> e three.js</span></td></tr>
+          </table>
+        </section>
+
+        <section class="part" id="uses">
+          <h2><span lang="en">What it is for</span><span lang="pt">Para que serve</span></h2>
+
+          <article class="use" data-use="record">
+            <h3><span lang="en">Record an animation of a capture</span><span lang="pt">Gravar uma animação de uma captura</span></h3>
+            <p>
+              <span lang="en">Set a camera movement (an orbit, a line or a path through points), give it a length in bars or in seconds, switch the effects on and record. A timeline moves the controls, calls the scenes and starts the camera movements, and records frame by frame. The video has no sound.</span>
+              <span lang="pt">Monte um movimento de câmera (uma órbita, uma linha ou um percurso por pontos), dê a ele uma duração em compassos ou em segundos, ligue os efeitos e grave. Uma timeline mexe os controles, chama as cenas e começa os movimentos de câmera, e grava quadro a quadro. O vídeo sai sem som.</span>
+            </p>
+            <table class="facts">
+              <tr><th><span lang="en">Photo</span><span lang="pt">Foto</span></th><td>PNG, Shift + F</td></tr>
+              <tr><th><span lang="en">Video</span><span lang="pt">Vídeo</span></th><td>WebM, Shift + V</td></tr>
+              <tr><th>Timeline</th><td><span lang="en">60 frames a second, up to 3840 × 2160</span><span lang="pt">60 quadros por segundo, até 3840 × 2160</span></td></tr>
+            </table>
+            <p class="act">
+              <button type="button" class="play" data-use="record"><span lang="en">Run it in the app</span><span lang="pt">Rodar no app</span></button>
+              <span class="cost"><span lang="en">Pátio, already open</span><span lang="pt">Pátio, já aberto</span></span>
+            </p>
+          </article>
+
+          <article class="use" data-use="space">
+            <h3><span lang="en">A 3D place to walk through</span><span lang="pt">Um ambiente 3D para percorrer</span></h3>
+            <p>
+              <span lang="en">Drag to look around and scroll to zoom, or leave the camera to one of seven styles that move by themselves: handheld, drone, crane, nervous, orbit, portrait and flight. A zone of the capture can dissolve and leave a floor grid in its place.</span>
+              <span lang="pt">Arraste para olhar em volta e role para dar zoom, ou deixe a câmera com um dos sete estilos que se movem sozinhos: na mão, drone, grua, nervosa, órbita, retrato e voo. Uma zona da captura pode dissolver e deixar um grid de chão no lugar.</span>
+            </p>
+            <table class="facts">
+              <tr><th><span lang="en">Captures</span><span lang="pt">Capturas</span></th><td><span lang="en">up to two in one scene, each turned, moved and scaled</span><span lang="pt">até duas na mesma cena, cada uma girada, movida e escalada</span></td></tr>
+              <tr><th><span lang="en">Zones</span><span lang="pt">Zonas</span></th><td><span lang="en">front, middle and back, taken from the depth of the capture</span><span lang="pt">frente, meio e fundo, tirados da profundidade da captura</span></td></tr>
+            </table>
+            <p class="act">
+              <button type="button" class="play" data-use="space"><span lang="en">Run it in the app</span><span lang="pt">Rodar no app</span></button>
+              <span class="cost"><span lang="en">Pátio, already open</span><span lang="pt">Pátio, já aberto</span></span>
+            </p>
+          </article>
+
+          <article class="use" data-use="touch">
+            <h3><span lang="en">An exhibition people can touch</span><span lang="pt">Uma exposição que o público toca</span></h3>
+            <p>
+              <span lang="en">Choose what a tap on the image does: a pulse of light, an expansion or a glitch. The effect starts at the point of the capture that was touched, with a mouse or with a finger, and the image comes back whole.</span>
+              <span lang="pt">Escolha o que um toque na imagem faz: um pulso de luz, uma expansão ou um glitch. O efeito começa no ponto da captura que foi tocado, com o mouse ou com o dedo, e a imagem volta inteira.</span>
+            </p>
+            <table class="facts">
+              <tr><th><span lang="en">Here</span><span lang="pt">Aqui</span></th><td><span lang="en">run it, then tap the image: the expansion closes on the point</span><span lang="pt">rode e toque na imagem: a expansão fecha no ponto</span></td></tr>
+              <tr><th><span lang="en">Screen</span><span lang="pt">Tela</span></th><td><span lang="en">F opens full screen, P folds the panel</span><span lang="pt">F abre a tela cheia, P recolhe o painel</span></td></tr>
+            </table>
+            <p class="act">
+              <button type="button" class="play" data-use="touch"><span lang="en">Run it in the app</span><span lang="pt">Rodar no app</span></button>
+              <span class="cost"><span lang="en">Pátio, already open</span><span lang="pt">Pátio, já aberto</span></span>
+            </p>
+          </article>
+
+          <article class="use" data-use="band">
+            <h3><span lang="en">Visuals for a band, played from Ableton Live</span><span lang="pt">Visual de banda, tocado pelo Ableton Live</span></h3>
+            <p>
+              <span lang="en">A MIDI track of the Live Set sends its clips to the app through a virtual port, with no plugin. Four spotlights move in shapes counted in beats and can chase each other. The beat comes from MIDI clock, or from the tempo of the app when no DAW is playing.</span>
+              <span lang="pt">Uma faixa MIDI do Set do Live manda os clipes para o app por uma porta virtual, sem plugin. Quatro focos de luz se movem em formas contadas em batidas e podem perseguir uns aos outros. A batida vem do MIDI clock, ou do tempo do próprio app quando nenhuma DAW está tocando.</span>
+            </p>
+            <table class="facts">
+              <tr><th><span lang="en">Here</span><span lang="pt">Aqui</span></th><td><span lang="en">four spotlights on the tempo of the app, 120 BPM</span><span lang="pt">quatro focos no tempo do app, 120 BPM</span></td></tr>
+              <tr><th><span lang="en">Map</span><span lang="pt">Mapear</span></th><td><span lang="en">press M, click a control, move the controller</span><span lang="pt">aperte M, clique num controle, mexa no controlador</span></td></tr>
+            </table>
+            <p class="act">
+              <button type="button" class="play" data-use="band"><span lang="en">Run it in the app</span><span lang="pt">Rodar no app</span></button>
+              <span class="cost"><span lang="en">loads Luz &amp; Breno, 34 MB</span><span lang="pt">carrega Luz &amp; Breno, 34 MB</span></span>
+            </p>
+          </article>
+        </section>
+
+        <section class="part" id="effects">
+          <h2><span lang="en">Effects</span><span lang="pt">Efeitos</span></h2>
+          <p class="lead">
+            <span lang="en">A capture is a cloud of points with no objects in it, so the app cuts it by depth into three zones: front, middle and back. Each effect says in which zones it acts, and every effect acts on the points of the capture, not on a layer over the screen.</span>
+            <span lang="pt">Uma captura é uma nuvem de pontos sem objetos dentro, então o app corta ela pela profundidade em três zonas: frente, meio e fundo. Cada efeito diz em quais zonas age, e todo efeito age nos pontos da captura, não numa camada por cima da tela.</span>
+          </p>
+          <table class="fx">
+            <tr>
+              <th><span lang="en">Light</span><span lang="pt">Luz</span></th>
+              <td><span lang="en">Changes the colour and brightness of the capture's own points. Three shapes: point, beam and ring. The capture can be dimmed so the light reads as light.</span><span lang="pt">Muda a cor e o brilho dos próprios pontos da captura. Três formas: ponto, feixe e anel. A captura pode ser escurecida para a luz aparecer como luz.</span></td>
+              <td><button type="button" data-show="light"><span lang="en">show</span><span lang="pt">ver</span></button></td>
+            </tr>
+            <tr>
+              <th><span lang="en">Spotlights</span><span lang="pt">Focos</span></th>
+              <td><span lang="en">Four directional lights, each placed with a click on the image and aimed with a second one. They move in shapes counted in beats of the song and can chase each other.</span><span lang="pt">Quatro luzes direcionais, cada uma posta com um clique na imagem e mirada com outro. Elas se movem em formas contadas em batidas da música e podem perseguir umas às outras.</span></td>
+              <td></td>
+            </tr>
+            <tr>
+              <th><span lang="en">Fog</span><span lang="pt">Névoa</span></th>
+              <td><span lang="en">A cloud of its own points: at a fixed place, covering a zone, or wandering inside it. It takes the colour of the lights that reach it.</span><span lang="pt">Uma nuvem de pontos própria: num lugar fixo, cobrindo uma zona ou andando dentro dela. Pega a cor das luzes que chegam nela.</span></td>
+              <td><button type="button" data-show="fog"><span lang="en">show</span><span lang="pt">ver</span></button></td>
+            </tr>
+            <tr>
+              <th><span lang="en">Lines</span><span lang="pt">Linhas</span></th>
+              <td><span lang="en">One to eight lines cross the capture and take it apart where they pass; it comes back together behind them. One knob goes from an even row to chaos.</span><span lang="pt">De uma a oito linhas cruzam a captura e desmancham por onde passam; ela se recompõe atrás. Um controle vai da fileira igual ao caos.</span></td>
+              <td><button type="button" data-show="lines"><span lang="en">show</span><span lang="pt">ver</span></button></td>
+            </tr>
+            <tr>
+              <th><span lang="en">Expansion</span><span lang="pt">Expansão</span></th>
+              <td><span lang="en">A front spreads over the capture, turns it to dust, holds, and gives it back.</span><span lang="pt">Uma frente se espalha pela captura, vira poeira, segura e devolve.</span></td>
+              <td><button type="button" data-show="expand"><span lang="en">show</span><span lang="pt">ver</span></button></td>
+            </tr>
+            <tr>
+              <th>Glitch</th>
+              <td><span lang="en">Pieces of the capture go to the wrong place and stay there for a while, in bursts. Three kinds: displace, teleport and corrupt.</span><span lang="pt">Pedaços da captura vão para o lugar errado e ficam lá por um tempo, em rajadas. Três tipos: deslocar, teleporte e corromper.</span></td>
+              <td><button type="button" data-show="glitch"><span lang="en">show</span><span lang="pt">ver</span></button></td>
+            </tr>
+            <tr>
+              <th><span lang="en">Zones + grid</span><span lang="pt">Zonas + grid</span></th>
+              <td><span lang="en">A zone can dissolve and come back in a set time. With the back gone, a floor grid shows where the capture ends.</span><span lang="pt">Uma zona pode dissolver e voltar num tempo definido. Sem o fundo, um grid de chão aparece onde a captura acaba.</span></td>
+              <td><button type="button" data-show="island"><span lang="en">show</span><span lang="pt">ver</span></button></td>
+            </tr>
+            <tr>
+              <th><span lang="en">Camera</span><span lang="pt">Câmera</span></th>
+              <td><span lang="en">Movements you set: an orbit, a line or a path through points, as long as a number of bars or seconds. Seven styles move it by themselves. A lens filter adds chromatic aberration.</span><span lang="pt">Movimentos que você monta: uma órbita, uma linha ou um percurso por pontos, com a duração em compassos ou segundos. Sete estilos movem a câmera sozinhos. Um filtro de lente põe aberração cromática.</span></td>
+              <td></td>
+            </tr>
+          </table>
+          <p class="credit">
+            <span lang="en">Pátio: SA3D_R&amp;D_XP47 by <a href="https://superspl.at/view?id=cdcec084" target="_blank" rel="noopener noreferrer">Stéphane Agullo</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Luz &amp; Breno and Carro: captures by Gabriel Worm.</span>
+            <span lang="pt">Pátio: SA3D_R&amp;D_XP47, de <a href="https://superspl.at/view?id=cdcec084" target="_blank" rel="noopener noreferrer">Stéphane Agullo</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Luz &amp; Breno e Carro: capturas de Gabriel Worm.</span>
+          </p>
+        </section>
+      </div>
+
+      <aside class="live" id="live">
+        <div class="frame">
+          <img class="still" src="./app/poster/patio.jpg" alt="">
+          <iframe id="app" title="INTER:AKT" data-src="./app/index.html?embed=1&scene=patio" allow="fullscreen"></iframe>
+          <span class="state" id="state" role="status">
+            <span data-s="loading"><span lang="en">loading the capture</span><span lang="pt">carregando a captura</span></span>
+            <span data-s="failed"><span lang="en">the capture did not open</span><span lang="pt">a captura não abriu</span></span>
+          </span>
+          <button class="run" id="run" type="button"><span lang="en">Run the app here (8 MB)</span><span lang="pt">Rodar o app aqui (8 MB)</span></button>
+        </div>
+        <p class="now"><span class="k"><span lang="en">Showing</span><span lang="pt">Mostrando</span></span> <span id="now"><span lang="en">Pátio, nothing on</span><span lang="pt">Pátio, nada ligado</span></span></p>
+        <div class="chips" id="chips" role="group" aria-label="Effects">
+          <button type="button" data-look="light"><span lang="en">Light</span><span lang="pt">Luz</span></button>
+          <button type="button" data-look="beam"><span lang="en">Beam</span><span lang="pt">Feixe</span></button>
+          <button type="button" data-look="fog"><span lang="en">Fog</span><span lang="pt">Névoa</span></button>
+          <button type="button" data-look="lines"><span lang="en">Lines</span><span lang="pt">Linhas</span></button>
+          <button type="button" data-look="expand"><span lang="en">Expansion</span><span lang="pt">Expansão</span></button>
+          <button type="button" data-look="glitch">Glitch</button>
+          <button type="button" data-look="island"><span lang="en">No back + grid</span><span lang="pt">Sem fundo + grid</span></button>
+        </div>
+        <p class="hint"><span lang="en">This is the app, not a video. Drag to look around, scroll to zoom.</span><span lang="pt">Isto é o app, não um vídeo. Arraste para olhar em volta, role para dar zoom.</span></p>
+      </aside>
+    </div>
+
+    <section class="block" id="interface">
+      <h2>Interface</h2>
+      <div class="chips views" role="group" aria-label="Interface">
+        <button type="button" data-view="scene" aria-pressed="true"><span lang="en">Scene</span><span lang="pt">Cena</span></button>
+        <button type="button" data-view="camera" aria-pressed="false"><span lang="en">Camera</span><span lang="pt">Câmera</span></button>
+        <button type="button" data-view="effects" aria-pressed="false"><span lang="en">Effects</span><span lang="pt">Efeitos</span></button>
+        <button type="button" data-view="light" aria-pressed="false"><span lang="en">Light</span><span lang="pt">Luz</span></button>
+        <button type="button" data-view="control" aria-pressed="false"><span lang="en">Control</span><span lang="pt">Controle</span></button>
+        <button type="button" data-view="timeline" aria-pressed="false"><span lang="en">Scenes and timeline</span><span lang="pt">Cenas e timeline</span></button>
+      </div>
+      <figure data-view="scene">
+        <img lang="en" src="./assets/ui-scene-en-CiYx8xRe.webp" alt="The app, Scene" loading="lazy" width="1440" height="900">
+        <img lang="pt" src="./assets/ui-scene-pt-C1fPE3ex.webp" alt="O app, Cena" loading="lazy" width="1440" height="900">
+        <figcaption><span lang="en">Open a capture, add a second one, and move, turn and scale each of them.</span><span lang="pt">Abra uma captura, junte outra, e mova, gire e escale cada uma.</span></figcaption>
+      </figure>
+      <figure data-view="camera" hidden>
+        <img lang="en" src="./assets/ui-camera-en-DAiKyNDL.webp" alt="The app, Camera" loading="lazy" width="1440" height="900">
+        <img lang="pt" src="./assets/ui-camera-pt-D9KrmqTZ.webp" alt="O app, Câmera" loading="lazy" width="1440" height="900">
+        <figcaption><span lang="en">Camera movements you set, and seven styles that move by themselves.</span><span lang="pt">Movimentos de câmera que você monta, e sete estilos que se movem sozinhos.</span></figcaption>
+      </figure>
+      <figure data-view="effects" hidden>
+        <img lang="en" src="./assets/ui-effects-en-BnD_2S3s.webp" alt="The app, Effects" loading="lazy" width="1440" height="900">
+        <img lang="pt" src="./assets/ui-effects-pt-Lri6orJI.webp" alt="O app, Efeitos" loading="lazy" width="1440" height="900">
+        <figcaption><span lang="en">The three zones, and the effects with their controls.</span><span lang="pt">As três zonas, e os efeitos com os controles de cada um.</span></figcaption>
+      </figure>
+      <figure data-view="light" hidden>
+        <img lang="en" src="./assets/ui-light-en-Bip_rGC9.webp" alt="The app, Light" loading="lazy" width="1440" height="900">
+        <img lang="pt" src="./assets/ui-light-pt-DewLjhuu.webp" alt="O app, Luz" loading="lazy" width="1440" height="900">
+        <figcaption><span lang="en">The light of the capture, the light on its points and the four spotlights.</span><span lang="pt">A luz da captura, a luz nos pontos dela e os quatro focos.</span></figcaption>
+      </figure>
+      <figure data-view="control" hidden>
+        <img lang="en" src="./assets/ui-control-en-kqGVaEM7.webp" alt="The app, Control" loading="lazy" width="1440" height="900">
+        <img lang="pt" src="./assets/ui-control-pt-DrCLH65y.webp" alt="O app, Controle" loading="lazy" width="1440" height="900">
+        <figcaption><span lang="en">The MIDI port, the map of the controls and what each CC does.</span><span lang="pt">A porta MIDI, o mapa dos controles e o que cada CC faz.</span></figcaption>
+      </figure>
+      <figure data-view="timeline" hidden>
+        <img lang="en" src="./assets/ui-timeline-en-CNuChblN.webp" alt="The app, Scenes and timeline" loading="lazy" width="1440" height="900">
+        <img lang="pt" src="./assets/ui-timeline-pt-DcqXlU5L.webp" alt="O app, Cenas e timeline" loading="lazy" width="1440" height="900">
+        <figcaption><span lang="en">Press L: the scenes of the Set, the clock, the timeline and its recording.</span><span lang="pt">Aperte L: as cenas do Set, o relógio, a timeline e a gravação dela.</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="block two" id="open">
+      <div>
+        <h2><span lang="en">Your capture</span><span lang="pt">Sua captura</span></h2>
+        <ol class="steps">
+          <li><span lang="en">Open the app and press <b>Open your capture</b>, press O, or drop the file on the page.</span><span lang="pt">Abra o app e aperte <b>Abrir a sua captura</b>, aperte O, ou arraste o arquivo para a página.</span></li>
+          <li><span lang="en">The app measures the capture and takes the three zones, the orbit and the size of the effects from its own points.</span><span lang="pt">O app mede a captura e tira dos próprios pontos as três zonas, a órbita e o tamanho dos efeitos.</span></li>
+          <li><span lang="en">The tabs are <b>Scene</b>, <b>Camera</b>, <b>Effects</b>, <b>Light</b> and <b>Control</b>. Switch an effect on, and undo any change with Ctrl + Z.</span><span lang="pt">As abas são <b>Cena</b>, <b>Câmera</b>, <b>Efeitos</b>, <b>Luz</b> e <b>Controle</b>. Ligue um efeito, e desfaça qualquer mudança com Ctrl + Z.</span></li>
+          <li><span lang="en">Save the Set: it keeps the captures, the camera and every control, and opens again from the File menu.</span><span lang="pt">Salve o Set: ele guarda as capturas, a câmera e cada controle, e abre de novo pelo menu Arquivo.</span></li>
+        </ol>
+      </div>
+      <figure>
+        <img src="./assets/shot-visual-AaeXYVD2.jpg" alt="" loading="lazy" width="1440" height="900">
+        <figcaption><span lang="en">The app with the Effects tab open.</span><span lang="pt">O app com a aba Efeitos aberta.</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="block two" id="midi">
+      <div>
+        <h2>MIDI</h2>
+        <p class="lead">
+          <span lang="en">The app listens to a virtual MIDI port (loopMIDI on Windows, IAC on macOS). In Ableton Live, a MIDI track sends its clips to that port: no plugin and no Max for Live device. With MIDI clock, camera movements and spotlights count bars and beats of the song. For a controller, press M, click a control on the screen and move a knob.</span>
+          <span lang="pt">O app escuta uma porta MIDI virtual (loopMIDI no Windows, IAC no macOS). No Ableton Live, uma faixa MIDI manda os clipes para essa porta: sem plugin e sem device de Max for Live. Com MIDI clock, os movimentos de câmera e os focos contam compassos e batidas da música. Para um controlador, aperte M, clique num controle da tela e mexa num botão.</span>
+        </p>
+      </div>
+      <figure>
+        <img src="./assets/shot-phone-B67mktUI.jpg" alt="" loading="lazy" width="390" height="844">
+        <figcaption><span lang="en">On a phone: the image on top, the panel folds away.</span><span lang="pt">No celular: a imagem em cima, o painel recolhe.</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="block" id="license">
+      <h2><span lang="en">License</span><span lang="pt">Licença</span></h2>
+      <p class="lead">
+        <span lang="en">INTER:AKT is under the <a href="https://github.com/ntworm/inter-akt/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a>: study, personal projects and other noncommercial uses are free. A paid show, a paid exhibition, work for a client or any other commercial use needs the written permission of Gabriel Worm. Ask for it through <a href="https://ntworm.github.io" target="_blank" rel="noopener noreferrer">his page</a>. The source code is not published.</span>
+        <span lang="pt">O INTER:AKT está sob a <a href="https://github.com/ntworm/inter-akt/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">PolyForm Noncommercial License 1.0.0</a>: estudo, projeto pessoal e outros usos não comerciais são livres. Show pago, exposição paga, trabalho para cliente ou qualquer outro uso comercial precisa da autorização por escrito de Gabriel Worm. Peça pela <a href="https://ntworm.github.io" target="_blank" rel="noopener noreferrer">página dele</a>. O código-fonte não é publicado.</span>
+      </p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <span><span lang="en">Made by</span><span lang="pt">Feito por</span> <a href="https://ntworm.github.io" target="_blank" rel="noopener noreferrer">Gabriel Worm</a>, © 2026, <a href="https://github.com/ntworm/inter-akt/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">PolyForm Noncommercial 1.0.0</a></span>
+    <span><a href="https://github.com/ntworm/inter-akt" target="_blank" rel="noopener noreferrer">GitHub</a>, <a href="./app/THIRD-PARTY.txt"><span lang="en">Third-party code</span><span lang="pt">Código de terceiros</span></a>, <a href="./app/scenes/CREDITS.txt"><span lang="en">Scene credits</span><span lang="pt">Créditos das cenas</span></a></span>
+  </footer>
+
+</body>
+</html>

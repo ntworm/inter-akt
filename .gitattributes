@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.spz binary
+*.sog binary
+*.splat binary
+*.webp binary
+*.jpg binary
+*.woff2 binary

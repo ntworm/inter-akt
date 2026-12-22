@@ -1,0 +1,25 @@
+INTER:AKT
+Copyright © 2026 Gabriel Worm (https://github.com/ntworm)
+
+INTER:AKT is licensed under the PolyForm Noncommercial License 1.0.0:
+https://polyformproject.org/licenses/noncommercial/1.0.0
+
+Commercial use requires the prior written permission of the copyright holder.
+
+What the license above does not cover
+-------------------------------------
+app/scenes/patio.sog, its reduced copy app/assets/patio.preview-*.splat, and
+the images made from it: "SA3D_R&D_XP47" by Stéphane Agullo
+(https://superspl.at/view?id=cdcec084), CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/). Changes: the reduced copy is a
+sample of the points; the images show the capture in the app, with effects on.
+
+app/scenes/carro.spz and app/scenes/luzoebreno.spz, and their reduced copies in
+app/assets: captures by Gabriel Worm. All rights reserved. They are here to be
+opened in the app.
+
+Third-party code and fonts inside the app keep their own licenses, listed in
+app/THIRD-PARTY.txt.
+
+Ableton and Live are trademarks of Ableton AG. INTER:AKT is an independent
+project, not affiliated with, endorsed by, or sponsored by Ableton AG.
