@@ -49,8 +49,9 @@ A captura fica no seu computador: o app não tem servidor e não envia o arquivo
 - **Foto:** `Shift + F` salva a imagem em PNG.
 - **Vídeo em tempo real:** `Shift + V` começa e para. O vídeo segue o que a máquina consegue desenhar.
 - **Vídeo pela timeline:** aperte `L`, escolha 1920 × 1080, 2560 × 1440 ou 3840 × 2160, e aperte **Gravar a timeline**. Cada quadro é desenhado e escrito um por um, a 60 quadros por segundo: uma máquina lenta demora mais, mas não perde quadro.
+- **Áudio nesse vídeo:** aperte **Áudio do vídeo** ao lado do tamanho e escolha um arquivo antes de gravar. Ele começa junto com a timeline e é cortado no fim dela. Se o arquivo for mais curto, o resto fica em silêncio. O app não toca o arquivo, e a gravação no tamanho da tela ou com `Shift + V` sai sem som.
 
-Os vídeos são arquivos WebM sem som. O vídeo inteiro fica na memória até o fim: perto de 300 MB por minuto em 4K.
+Os vídeos são arquivos WebM. O vídeo inteiro fica na memória até o fim: perto de 300 MB por minuto em 4K.
 
 ## MIDI e Ableton Live
 

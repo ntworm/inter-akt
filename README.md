@@ -49,8 +49,9 @@ The capture stays on your computer: the app has no server and does not upload it
 - **Photo:** `Shift + F` saves the image as a PNG.
 - **Video in real time:** `Shift + V` starts and stops. The video follows what the machine can draw.
 - **Video from the timeline:** press `L`, choose 1920 × 1080, 2560 × 1440 or 3840 × 2160, and press **Record the timeline**. Each frame is drawn and written one by one at 60 frames a second, so a slow machine takes longer but loses no frame.
+- **Audio in that video:** press **Audio of the video** beside the size and choose a file before recording. It starts with the timeline and is cut at the end of it. If the file is shorter, the rest is silent. The app does not play the file, and a recording at the size of the screen or with `Shift + V` has no sound.
 
-The videos are WebM files with no sound. The whole video stays in memory until the end: about 300 MB for each minute in 4K.
+The videos are WebM files. The whole video stays in memory until the end: about 300 MB for each minute in 4K.
 
 ## MIDI and Ableton Live
 
