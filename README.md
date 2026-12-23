@@ -25,7 +25,7 @@ INTER:AKT opens Gaussian splatting captures in the browser, moves a camera throu
 ## Open your capture
 
 1. [Open the app](https://ntworm.github.io/inter-akt/app/?lang=en) and press **Open your capture**, press `O`, or drop the file on the page. It opens `.ply`, `.spz`, `.splat`, `.ksplat` and `.sog`.
-2. The app measures the capture and takes three zones (front, middle and back), the orbit and the size of the effects from its own points.
+2. The app measures the capture and takes three zones around one point (centre, around and back), the orbit and the size of the effects from its own points. A touch on the image moves the point and two faders size the zones.
 3. Switch an effect on in the **Effects** tab.
 4. Save the Set with `Ctrl + S`. It keeps the captures, the camera and every control in this browser. Export it from the File menu to keep a copy in a file.
 
