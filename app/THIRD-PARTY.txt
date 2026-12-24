@@ -1,4 +1,4 @@
-INTER:AKT ships code of these projects.
+SplatDeck ships code of these projects.
 
 == Spark (@sparkjsdev/spark 2.4.0) ==
 The MIT License

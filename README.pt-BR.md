@@ -1,11 +1,11 @@
-# INTER:AKT
+# SplatDeck
 
 [English](README.md) · **Português (Brasil)**
 
-O INTER:AKT abre capturas em Gaussian splatting no navegador, move uma câmera por dentro delas e põe luz, névoa, linhas, expansão e glitch nos pontos delas. Dá para tocar pelo painel, por um toque na imagem ou por MIDI, e a imagem sai como foto PNG ou vídeo WebM.
+O SplatDeck abre capturas em Gaussian splatting no navegador, move uma câmera por dentro delas e põe luz, névoa, linhas, expansão e glitch nos pontos delas. Dá para tocar pelo painel, por um toque na imagem ou por MIDI, e a imagem sai como foto PNG ou vídeo WebM.
 
-- **[Abrir o app](https://ntworm.github.io/inter-akt/app/?lang=pt)**: sem instalar nada e sem conta.
-- **[Página do produto](https://ntworm.github.io/inter-akt/?lang=pt)**: quatro usos e os efeitos, cada um rodando no app dentro da página.
+- **[Abrir o app](https://ntworm.github.io/splatdeck/app/?lang=pt)**: sem instalar nada e sem conta.
+- **[Página do produto](https://ntworm.github.io/splatdeck/?lang=pt)**: quatro usos e os efeitos, cada um rodando no app dentro da página.
 
 ![O app com névoa e um feixe de luz numa captura](images/effects-pt.webp)
 
@@ -24,7 +24,7 @@ O INTER:AKT abre capturas em Gaussian splatting no navegador, move uma câmera p
 
 ## Abrir a sua captura
 
-1. [Abra o app](https://ntworm.github.io/inter-akt/app/?lang=pt) e aperte **Abrir a sua captura**, aperte `O`, ou arraste o arquivo para a página. Ele abre `.ply`, `.spz`, `.splat`, `.ksplat` e `.sog`.
+1. [Abra o app](https://ntworm.github.io/splatdeck/app/?lang=pt) e aperte **Abrir a sua captura**, aperte `O`, ou arraste o arquivo para a página. Ele abre `.ply`, `.spz`, `.splat`, `.ksplat` e `.sog`.
 2. O app mede a captura e tira dos próprios pontos as três zonas em volta de um ponto (centro, entorno e fundo), a órbita e o tamanho dos efeitos. Um toque na imagem muda o ponto e dois faders dão o tamanho das zonas.
 3. Ligue um efeito na aba **Efeitos**.
 4. Salve o Set com `Ctrl + S`. Ele guarda as capturas, a câmera e cada controle neste navegador. Exporte pelo menu Arquivo para ter uma cópia em arquivo.
@@ -80,7 +80,7 @@ Para um controlador, aperte `M`, clique num controle da tela e mexa num botão.
 
 ## O que há neste repositório
 
-A página do produto e o app compilado, como o GitHub Pages serve. O código-fonte não é publicado, e os arquivos de `app/` são a saída da compilação. Para contar um problema, abra uma [issue](https://github.com/ntworm/inter-akt/issues) com o navegador, a placa de vídeo e o que você fez.
+A página do produto e o app compilado, como o GitHub Pages serve. O código-fonte não é publicado, e os arquivos de `app/` são a saída da compilação. Para contar um problema, abra uma [issue](https://github.com/ntworm/splatdeck/issues) com o navegador, a placa de vídeo e o que você fez.
 
 ## Licença
 
@@ -90,4 +90,4 @@ A página do produto e o app compilado, como o GitHub Pages serve. O código-fon
 
 As capturas de exemplo e o código de terceiros têm termos próprios: veja [NOTICE](NOTICE) e [app/THIRD-PARTY.txt](app/THIRD-PARTY.txt). O Pátio é [SA3D_R&D_XP47](https://superspl.at/view?id=cdcec084), de Stéphane Agullo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
-© 2026 Gabriel Worm. Ableton e Live são marcas da Ableton AG. O INTER:AKT é um projeto independente, sem vínculo, endosso ou patrocínio da Ableton AG.
+© 2026 Gabriel Worm. Ableton e Live são marcas da Ableton AG. O SplatDeck é um projeto independente, sem vínculo, endosso ou patrocínio da Ableton AG.

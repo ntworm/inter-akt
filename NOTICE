@@ -1,7 +1,7 @@
-INTER:AKT
+SplatDeck
 Copyright © 2026 Gabriel Worm (https://github.com/ntworm)
 
-INTER:AKT is licensed under the PolyForm Noncommercial License 1.0.0:
+SplatDeck is licensed under the PolyForm Noncommercial License 1.0.0:
 https://polyformproject.org/licenses/noncommercial/1.0.0
 
 Commercial use requires the prior written permission of the copyright holder.
@@ -21,5 +21,5 @@ opened in the app.
 Third-party code and fonts inside the app keep their own licenses, listed in
 app/THIRD-PARTY.txt.
 
-Ableton and Live are trademarks of Ableton AG. INTER:AKT is an independent
+Ableton and Live are trademarks of Ableton AG. SplatDeck is an independent
 project, not affiliated with, endorsed by, or sponsored by Ableton AG.
