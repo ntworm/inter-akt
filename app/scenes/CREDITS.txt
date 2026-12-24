@@ -5,5 +5,5 @@ patio.sog
   License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
   Changes: none to the file; splats/patio.preview.splat is a reduced sample of it.
 
-carro.spz, luzoebreno.spz
+veiculo.spz, retrato.spz
   Captures by Gabriel Worm. All rights reserved.
