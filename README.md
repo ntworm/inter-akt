@@ -19,7 +19,7 @@ SplatDeck opens Gaussian splatting captures in the browser, moves a camera throu
 ## Requirements
 
 - Microsoft Edge or Google Chrome on a computer, with a graphics card. The app was measured on Windows 11 with an RTX 5070.
-- On a phone the page and the app adapt to the small screen. They were tested in an emulated phone screen, not yet on a range of real phones.
+- On a phone the page and the app adapt to the small screen.
 - MIDI and frame-by-frame recording depend on Web MIDI and WebCodecs, which Edge and Chrome have.
 
 ## Open your capture

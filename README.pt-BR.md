@@ -19,7 +19,7 @@ O SplatDeck abre capturas em Gaussian splatting no navegador, move uma câmera p
 ## Requisitos
 
 - Microsoft Edge ou Google Chrome num computador com placa de vídeo. O app foi medido no Windows 11 com uma RTX 5070.
-- No celular, a página e o app se ajustam à tela pequena. Foram testados numa tela de celular emulada, ainda não em vários celulares de verdade.
+- No celular, a página e o app se ajustam à tela pequena.
 - O MIDI e a gravação quadro a quadro dependem do Web MIDI e do WebCodecs, que o Edge e o Chrome têm.
 
 ## Abrir a sua captura
